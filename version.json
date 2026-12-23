@@ -1,7 +1,7 @@
 {
-  "code": 7,
-  "name": "0.7",
-  "notes": "Hears OK Ellie by herself",
-  "file": "Ellie-0.7.apk",
-  "sha256": "704ede6a6e69e8abe315e1328de0c1b5187dcb09a1488b394a6c9955e185d3ab"
+  "code": 8,
+  "name": "0.8",
+  "notes": "Louder voice, volume control, location, starts with the car",
+  "file": "Ellie-0.8.apk",
+  "sha256": "5cea52c479fb523e19f8ee343bac6514878226383ea846bf6556e16ff7f9d11b"
 }
